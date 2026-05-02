@@ -1,0 +1,20 @@
+Shape: (50000, 16)
+Columns: ['VIN (1-10)', 'County', 'City', 'State', 'Postal Code', 'Model Year', 'Make', 'Model', 'Electric Vehicle Type', 'Clean Alternative Fuel Vehicle (CAFV) Eligibility', 'Electric Range', 'Legislative District', 'DOL Vehicle ID', 'Vehicle Location', 'Electric Utility', '2020 Census Tract']
+
+DataTypes:
+VIN (1-10)                                               str
+County                                                   str
+City                                                     str
+State                                                    str
+Postal Code                                          float64
+Model Year                                             int64
+Make                                                     str
+Model                                                    str
+Electric Vehicle Type                                    str
+Clean Alternative Fuel Vehicle (CAFV) Eligibility        str
+Electric Range                                       float64
+Legislative District                                 float64
+DOL Vehicle ID                                         int64
+Vehicle Location                                         str
+Electric Utility                                         str
+2020 Census Tract                                    float64

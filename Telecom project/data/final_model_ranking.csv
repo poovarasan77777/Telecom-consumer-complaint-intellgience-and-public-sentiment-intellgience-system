@@ -1,0 +1,30 @@
+Model,Type,Accuracy %,Rank
+[Clf] SVM,Classification,100.0,1.0
+[Clf] XGBoost,Classification,100.0,1.0
+[Clf] CatBoost,Classification,100.0,1.0
+[Clf] KNN,Classification,100.0,1.0
+[Clf] Logistic Regression,Classification,100.0,1.0
+[Clf] LightGBM,Classification,99.50248756218906,6.0
+[Clf] Naive Bayes,Classification,99.50248756218906,6.0
+[Clf] Random Forest,Classification,99.50248756218906,6.0
+[Clf] Extra Trees,Classification,99.50248756218906,6.0
+[Clf] AdaBoost,Classification,99.00497512437812,10.0
+[Clf] Decision Tree,Classification,99.00497512437812,10.0
+[Clf] Gradient Boosting,Classification,99.00497512437812,10.0
+[NLP] VADER Heuristic,Text Classification,81.23,13.0
+[NLP] TF-IDF + SVM,Text Classification,75.0,14.0
+[NLP] TF-IDF + Logistic Regression,Text Classification,75.0,14.0
+[NLP] TF-IDF + Naive Bayes,Text Classification,66.66666666666666,16.0
+[Reg] CatBoost,Regression,57.20695480538232,17.0
+[Reg] XGBoost,Regression,56.56656622886658,18.0
+[Reg] Random Forest,Regression,51.957879109910365,19.0
+[Reg] Decision Tree,Regression,48.75556471346299,20.0
+[Reg] Gradient Boosting,Regression,45.873789786204846,21.0
+[Reg] LightGBM,Regression,45.55166510669157,22.0
+[Reg] AdaBoost,Regression,18.4414284153537,23.0
+[Reg] KNN,Regression,15.527698311891026,24.0
+[Reg] Linear Regression,Regression,2.4225003318903093,25.0
+[Reg] Ridge,Regression,2.421001210727858,26.0
+[Reg] ElasticNet,Regression,1.3245500745364236,27.0
+[Reg] Lasso,Regression,0.6895277183561643,28.0
+[Reg] SVR,Regression,-7.009880947261715,29.0
